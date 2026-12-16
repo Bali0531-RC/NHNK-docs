@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: NHNK
+  structure:
+    - type: space
+      key: nhnk-dokumentacio
+      title: NHNK dokumentáció
+      path: felhasznaloi-utmutato
+      default: true
+      content:
+        directory: ./docs
+        language: hu
