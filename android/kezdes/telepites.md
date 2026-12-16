@@ -31,7 +31,7 @@ Az iPhone-os NHNK egy külön, natív app, amit Béres Marcell (`mp_bmx`) fejles
 
 [NHNK az App Store-ban](https://apps.apple.com/us/app/nhnk-uni-schedule-grades/id6835257595)
 
-Ez a dokumentáció az androidos appot írja le.
+Ez a dokumentáció az androidos appot írja le. Az iPhone-os leírás az **iOS** fülön lesz, ha elkészül.
 {% endtab %}
 
 {% tab title="Böngésző (demó)" %}

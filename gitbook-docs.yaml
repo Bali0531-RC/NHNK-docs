@@ -2,11 +2,31 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: NHNK
   structure:
-    - type: space
-      key: nhnk-dokumentacio
-      title: NHNK dokumentáció
-      path: felhasznaloi-utmutato
-      default: true
-      content:
-        directory: ./docs
-        language: hu
+    - type: section
+      key: android
+      title: Android
+      path: android
+      icon: android
+      children:
+        - type: space
+          key: nhnk-dokumentacio
+          title: NHNK dokumentáció
+          path: dokumentacio
+          default: true
+          content:
+            directory: ./android
+            language: hu
+    - type: section
+      key: ios
+      title: iOS (hamarosan)
+      path: ios
+      icon: apple
+      children:
+        - type: space
+          key: nhnk-ios
+          title: NHNK iPhone-ra
+          path: dokumentacio
+          default: true
+          content:
+            directory: ./ios
+            language: hu
