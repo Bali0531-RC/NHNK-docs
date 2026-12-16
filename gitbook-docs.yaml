@@ -7,6 +7,7 @@ site:
       title: Android
       path: android
       icon: android
+      default: true
       children:
         - type: space
           key: nhnk-dokumentacio
