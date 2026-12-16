@@ -1,11 +1,11 @@
 # Végpontok
 
-Az app által ténylegesen hívott összes Neptun-végpont. Az útvonalak az `<alap URL>/api/` utáni részt adják meg (modern API), kivéve a "Régi API" szakaszt. Az alap URL a bejelentkezéskor elmentett intézmény URL, lásd [README.md](README.md).
+Az app által ténylegesen hívott összes Neptun-végpont. Az útvonalak az `<alap URL>/api/` utáni részt adják meg (modern API), kivéve a "Régi API" szakaszt. Az alap URL a bejelentkezéskor elmentett intézmény URL, lásd [Áttekintés](README.md).
 
 Az `API-DOCS/endpoints.md` ennél bővebb, mert az **összes** megfigyelt route-ot (180 darab) felsorolja, de ott csak 16-ot jelöl "az NHNK használja" címkével, a 2.0.0-s állapot szerint. Itt a jelenlegi kód a mérvadó, ami ennél többet hív. A kutatási lista a többi route-ot is tartalmazza, ha új funkcióhoz keresel végpontot.
 
 {% hint style="info" %}
-Minden modern végpont `Authorization: Bearer <accessToken>` fejlécet kap. A hívó függvények a `getRequestWithStatus` útján egyszer újrapróbálnak lejárt tokennel (lásd [hitelesites.md](hitelesites.md)). A lista, `sortAndPage.*` paraméterű végpontoknál a `lastRow` indexnek tűnik, nem darabszámnak (`firstRow=0&lastRow=1` két elemet adott vissza), és előfordulhat, hogy egy sor két oldalon is szerepel, ezért az `ExamCenterApi` deduplikál.
+Minden modern végpont `Authorization: Bearer <accessToken>` fejlécet kap. A hívó függvények a `getRequestWithStatus` útján egyszer újrapróbálnak lejárt tokennel (lásd [Hitelesítés](hitelesites.md)). A lista, `sortAndPage.*` paraméterű végpontoknál a `lastRow` indexnek tűnik, nem darabszámnak (`firstRow=0&lastRow=1` két elemet adott vissza), és előfordulhat, hogy egy sor két oldalon is szerepel, ezért az `ExamCenterApi` deduplikál.
 {% endhint %}
 
 A mintaválaszok rövidítettek, a nem használt mezőket kihagytuk, az értékek kitaláltak (`ABC123`, `minta.hallgato`). A "Dart" oszlop a hívó függvényt adja meg.
@@ -19,7 +19,7 @@ A mintaválaszok rövidítettek, a nem használt mezőket kihagytuk, az értéke
 | `POST` | `Account/GetNewTokens` | `{}` | új access token | `_APIRequest.tryTokenRefresh` |
 | `POST` | `Account/OuterLogin` | `guid`, `lcid` | ELTE: a portál `guid`-jének cseréje tokenre | `ElteOuterLogin._exchangeOuterLogin` |
 
-A kérés- és válaszalakok részletes leírása a [hitelesites.md](hitelesites.md) fájlban van.
+A kérés- és válaszalakok részletes leírása a [Hitelesítés](hitelesites.md) oldalon van.
 
 ## Profil és általános adatok
 

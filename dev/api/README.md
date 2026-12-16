@@ -10,10 +10,10 @@ Minden mintaválasz egy intézményből, egy Neptun-verzióról és egy hallgat�
 
 | Fájl | Tartalom |
 | --- | --- |
-| [hitelesites.md](hitelesites.md) | Bejelentkezés, tokenek, 2FA, ELTE külön belépési útja |
-| [vegpontok.md](vegpontok.md) | Az app által hívott összes végpont |
-| [semak.md](semak.md) | JSON alakok és a hozzájuk tartozó Dart modellek |
-| [kliens-hasznalata.md](kliens-hasznalata.md) | Új végpont felvétele, tesztek írása |
+| [Hitelesítés](hitelesites.md) | Bejelentkezés, tokenek, 2FA, ELTE külön belépési útja |
+| [Végpontok](vegpontok.md) | Az app által hívott összes végpont |
+| [Adatsémák](semak.md) | JSON alakok és a hozzájuk tartozó Dart modellek |
+| [Az API használata a kódban](kliens-hasznalata.md) | Új végpont felvétele, tesztek írása |
 
 ## A két API-generáció
 
@@ -51,7 +51,7 @@ A modern API-hívások URL-je mindig `<alap URL>/api/<útvonal>`. Ebben a dokume
 
 A régi API-nál a bejelentkezés a `login.aspx` (vagy `/login`) végződést levágja, hozzáfűzi a `/MobileService.svc` részt, és a kapott URL-t menti el intézmény URL-ként. A kérések ezután `<mentett URL>/api/GetMarkbookData` alakúak.
 
-ELTE-nél a bejelentkezés után az intézmény URL a terheléselosztó által kijelölt `hallgatoN` gazdagépre cserélődik (lásd [hitelesites.md](hitelesites.md)).
+ELTE-nél a bejelentkezés után az intézmény URL a terheléselosztó által kijelölt `hallgatoN` gazdagépre cserélődik (lásd [Hitelesítés](hitelesites.md)).
 
 ## Hogyan választ az app intézményt és API-t
 
@@ -92,7 +92,7 @@ Nincs automatikus visszaesés: ha a modern bejelentkezés elbukik, az app nem pr
 {% endstep %}
 {% endstepper %}
 
-A `API-DOCS/discovery.md` nem az intézmények felderítéséről szól, hanem arról, hogyan készült a végpontlista (böngészőben, saját munkamenetben, személyes adatok rögzítése nélkül). Új végpont felderítésekor ugyanazokat a szabályokat kövesd, lásd [kliens-hasznalata.md](kliens-hasznalata.md).
+A `API-DOCS/discovery.md` nem az intézmények felderítéséről szól, hanem arról, hogyan készült a végpontlista (böngészőben, saját munkamenetben, személyes adatok rögzítése nélkül). Új végpont felderítésekor ugyanazokat a szabályokat kövesd, lásd [Az API használata a kódban](kliens-hasznalata.md).
 
 ## Közös fejlécek
 

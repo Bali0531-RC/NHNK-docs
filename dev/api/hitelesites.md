@@ -17,7 +17,7 @@ A döntési sorrend:
 {% stepper %}
 {% step %}
 ### Demó fiók
-Ha a felhasználónév és a jelszó is `DEMO`, a függvény `setIsDemoAccount(1)` hívással azonnal `1`-et ad. Nem megy kérés a hálózatra, a további hívások a beépített mintaadatot használják (lásd [README.md](README.md)).
+Ha a felhasználónév és a jelszó is `DEMO`, a függvény `setIsDemoAccount(1)` hívással azonnal `1`-et ad. Nem megy kérés a hálózatra, a további hívások a beépített mintaadatot használják (lásd [Áttekintés](README.md)).
 {% endstep %}
 {% step %}
 ### URL normalizálás

@@ -1,6 +1,6 @@
 # Adatsémák
 
-Ez a fájl a JSON alakokat és a hozzájuk tartozó Dart osztályokat írja le. A végpontonkénti mintaválaszok a [vegpontok.md](vegpontok.md) fájlban vannak, itt az a lényeg, hogy melyik mező hova kerül, és mire kell vigyázni.
+Ez a fájl a JSON alakokat és a hozzájuk tartozó Dart osztályokat írja le. A végpontonkénti mintaválaszok a [Végpontok](vegpontok.md) oldalban vannak, itt az a lényeg, hogy melyik mező hova kerül, és mire kell vigyázni.
 
 {% hint style="warning" %}
 A modern API mezői egy intézményből, egy Neptun-verzióról és egy fiókról származnak. A `null` itt azt jelenti, hogy "ezen a fiókon null volt", ami általában azt jelenti, hogy az intézmény nem tölti ki, nem azt, hogy a mező mindig üres. Minden mezőt `null`-biztosan olvass.
@@ -241,7 +241,7 @@ A `FeedTask.isQuestionnaire` igaz, ha a `type` tartalmazza a `questionnaire` sz�
 | --- | --- | --- |
 | BME és más fordított sorrendű listák | A `TakenSubjects/Terms` és a `Periods/GetTerms` egyes intézményeknél (például BME) a legújabbat adja elsőnek. Az app a félévnevet (`2025/26/2`, `2025/2026/1`, `2026-27-1`) évre és sorszámra bontja, és időrendbe rendezi (`NeptunTermOrder.sortOldestFirst`). Ha kevesebb mint két név értelmezhető, az eredeti sorrend marad. | `lib/API/models.dart`, `test/bme_compat_test.dart` |
 | ELTE: lejárt munkamenet HTML-ben | Az ELTE lejárt munkamenetnél nem 401-et ad, hanem bejelentkező oldalra irányít, amit a kliens követ, így `200` jön HTML törzzsel. A `looksLikeHtmlPage` ezt felismeri, és munkamenet-megújítást indít. | `InstitutesRequest.looksLikeHtmlPage` |
-| ELTE: bejelentkezés | külön portál, `guid`, `OuterLogin`. A feloldott `hallgatoN` gazdagép az intézmény URL. | [hitelesites.md](hitelesites.md) |
+| ELTE: bejelentkezés | külön portál, `guid`, `OuterLogin`. A feloldott `hallgatoN` gazdagép az intézmény URL. | [Hitelesítés](hitelesites.md) |
 | Egyes szerverek weboldalt adnak JSON helyett | A `postRequest` felismeri, és `ErrorMessage`-et ad. Ez általában rossz URL jele. | `_APIRequest.postRequest` |
 | Pannon: több csomópont | `neptun-ws01`, `neptun-ws03`. Egy halott csomópont lefagy, nem utasít el. | `InstituteFailover` |
 | Semmelweis: hiányos TLS-lánc | a köztes tanúsítványt az app mellékeli | `lib/tls_certs_io.dart` |

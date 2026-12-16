@@ -66,7 +66,7 @@ Mindkettő `bool`-t ad: `true`, ha a válasz 2xx. Lejárt tokennél egyszer meg�
 
 ## Új végpont felvétele
 
-A példában egy képzeletbeli `Dashboard/GetRemainingExamCount` hívás szerepel. **A válasz alakja kitalált**, a valódit a [vegpontok.md](vegpontok.md) szabályai szerint kell megállapítani, mielőtt bármi épül rá.
+A példában egy képzeletbeli `Dashboard/GetRemainingExamCount` hívás szerepel. **A válasz alakja kitalált**, a valódit a [Végpontok](vegpontok.md) szabályai szerint kell megállapítani, mielőtt bármi épül rá.
 
 {% stepper %}
 {% step %}
@@ -175,7 +175,7 @@ A felirat a `lib/l10n/app_hu.arb` és az angol megfelelő fájl kulcsa legyen, n
 {% endstep %}
 {% step %}
 ### Dokumentáció
-Add hozzá az útvonalat a [vegpontok.md](vegpontok.md) megfelelő területéhez (metódus, paraméterek, Dart függvény, rövidített minta), az alakot az `API-DOCS/schemas.md` fájlhoz, és ha új modellt vezettél be, a [semak.md](semak.md) fájlhoz.
+Add hozzá az útvonalat a [Végpontok](vegpontok.md) megfelelő területéhez (metódus, paraméterek, Dart függvény, rövidített minta), az alakot az `API-DOCS/schemas.md` fájlhoz, és ha új modellt vezettél be, a [Adatsémák](semak.md) fájlhoz.
 {% endstep %}
 {% endstepper %}
 
